@@ -3,7 +3,7 @@ Om Mishra 💫
 </h1>
 
 <p align="center">
-IIT BHU 🎓 
+IIT BHU ECE'28 🎓 
 </p>
 
 <p align="center">
