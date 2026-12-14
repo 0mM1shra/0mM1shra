@@ -1,9 +1,9 @@
 <h1 align="center">
-💫
+Om Mishra 💫
 </h1>
 
 <p align="center">
-🎓 
+IIT BHU 🎓 
 </p>
 
 <p align="center">
